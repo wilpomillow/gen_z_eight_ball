@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-a: #0b1020;
+  --bg-b: #060a14;
+  --bg-c: #0b2a7a;
+  --tri: #0b2a7a;
+  --tri-text: rgba(200, 230, 255, 0.9);
+  --panel: rgba(255, 255, 255, 0.08);
+  --panel-border: rgba(255, 255, 255, 0.16);
+}
+
+html.dark:root {
+  color-scheme: dark;
+}
+
+html.light:root {
+  --bg-a: #cfe7ff;
+  --bg-b: #e6d7ff;
+  --bg-c: #b7f0ff;
+  --tri: #ff4fa3;
+  --tri-text: rgba(255, 255, 255, 0.95);
+  --panel: rgba(255, 255, 255, 0.55);
+  --panel-border: rgba(255, 255, 255, 0.75);
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-genos), system-ui, sans-serif;
+}
+
+/* Animated gradient backdrop fallback (behind ReactBits canvas) */
+.gze-bg {
+  background: linear-gradient(120deg, var(--bg-a), var(--bg-b), var(--bg-c));
+  background-size: 200% 200%;
+}
+
+/* Triangle */
+.gze-triangle {
+  width: var(--tri-size, 160px);
+  height: calc(var(--tri-size, 160px) * 0.87);
+  background: var(--tri);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 18px;
+  position: relative;
+}
+
+.gze-triangle::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 14px;
+}
+
+.gze-triangle-text {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: 75%;
+  transform: translate(-50%, -50%) rotate(180deg);
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--tri-text);
+  filter: blur(2.2px);
+  opacity: 0.85;
+  user-select: none;
+}
+
+.gze-glass {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Utility layers */
+.abs-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.bg-vignette {
+  background: radial-gradient(1200px 700px at 50% 30%, rgba(255,255,255,0.08), transparent 55%),
+    radial-gradient(900px 600px at 20% 80%, rgba(0,0,0,0.35), transparent 55%),
+    radial-gradient(900px 600px at 80% 80%, rgba(0,0,0,0.35), transparent 55%);
+  mix-blend-mode: overlay;
+}
+
+.bg-noise {
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+/* Icon buttons */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255,255,255,0.16);
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.9);
+  transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+}
+.icon-btn:hover {
+  transform: translateY(-1px);
+  background: rgba(255,255,255,0.10);
+  border-color: rgba(255,255,255,0.22);
+}
+
+html.light .icon-btn {
+  border-color: rgba(0,0,0,0.12);
+  background: rgba(255,255,255,0.65);
+  color: rgba(15,23,42,0.92);
+}
+
+/* Triangle class names used by components */
+.triangle {
+  width: var(--tri-size, 180px);
+  height: calc(var(--tri-size, 180px) * 0.87);
+  background: var(--tri);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 18px;
+  position: absolute;
+}
+
+.triangle::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 14px;
+}
+
+.triangle__label {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: 78%;
+  transform: translate(-50%, -50%) rotate(180deg);
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--tri-text);
+  filter: blur(2.4px);
+  opacity: 0.72;
+  user-select: none;
+  line-height: 1.1;
+}
+
+.triangle--center {
+  position: relative;
+  width: min(250px, 52vw);
+  height: calc(min(250px, 52vw) * 0.87);
+}
+
+.triangle__text {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: 78%;
+  transform: translate(-50%, -50%) rotate(180deg);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--tri-text);
+  filter: blur(1.8px);
+  opacity: 0.9;
+  user-select: none;
+  line-height: 1.05;
+}
+
+.triangle__text--center {
+  font-size: clamp(16px, 2.5vw, 24px);
+}
+
+/* Light mode foreground text */
+html.light h1,
+html.light p,
+html.light li,
+html.light .text-white,
+html.light .text-white\/70,
+html.light .text-white\/50,
+html.light .text-white\/55,
+html.light .text-white\/80 {
+  color: rgba(15, 23, 42, 0.92) !important;
+}

@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="266" height="267">
+<path d="M0 0 C1.45032411 0.17997784 2.90084379 0.35838731 4.3515625 0.53515625 C10.28005868 1.29049998 15.98521927 2.65681285 21 6 C23.62531524 6.16713569 23.62531524 6.16713569 26 6 C26 6.66 26 7.32 26 8 C29.31114834 9.12880057 32.58978257 10.21302675 36 11 C36 11.66 36 12.32 36 13 C38.31 13.66 40.62 14.32 43 15 C43 15.66 43 16.32 43 17 C43.680625 17.061875 44.36125 17.12375 45.0625 17.1875 C48.99512049 18.27524609 51.92402281 20.34572936 55 23 C55.33 23.66 55.66 24.32 56 25 C56.639375 25.28875 57.27875 25.5775 57.9375 25.875 C60 27 60 27 61 29.0625 C61.33 29.701875 61.66 30.34125 62 31 C62.92232422 31.22042969 62.92232422 31.22042969 63.86328125 31.4453125 C66.37100778 32.09631281 67.38420015 32.98138575 69.1875 34.8125 C69.69667969 35.31394531 70.20585937 35.81539062 70.73046875 36.33203125 C72.16339939 38.21468166 72.46779306 39.72178082 73 42 C74.92467295 43.67632805 76.72136768 44.86068384 79 46 C79.2165625 46.928125 79.2165625 46.928125 79.4375 47.875 C80.10637067 50.40184477 81.02130699 51.33789787 83 53 C83.66 53.33 84.32 53.66 85 54 C85.11988281 54.69480469 85.23976562 55.38960937 85.36328125 56.10546875 C86.211842 59.96303631 88.17411343 62.9700578 90.1875 66.3125 C107.73195498 96.62067664 110.10949908 133.01843918 101.40795898 166.55175781 C97.59167962 180.23966755 90.79649258 192.23926516 82.98046875 204.01171875 C79.48184823 209.25209578 79.48184823 209.25209578 77 215 C76.44570312 215.27070313 75.89140625 215.54140625 75.3203125 215.8203125 C71.93181472 217.5430841 69.51461165 220.19685387 66.875 222.875 C66.33746094 223.40480469 65.79992187 223.93460938 65.24609375 224.48046875 C62.56188251 227.17806758 60.658564 229.60389276 59 233 C58.01 233.33 57.02 233.66 56 234 C55.67 234.66 55.34 235.32 55 236 C54.01 236.33 53.02 236.66 52 237 C51.34 237.721875 50.68 238.44375 50 239.1875 C44.60928974 244.80760219 37.52844666 247.77173022 30 249 C29.34 249.66 28.68 250.32 28 251 C27.01 251.33 26.02 251.66 25 252 C24.34 252.33 23.68 252.66 23 253 C20.3260876 253.89130413 17.76276177 254.47731534 15 255 C15 255.66 15 256.32 15 257 C13.99324219 256.97035156 12.98648438 256.94070313 11.94921875 256.91015625 C8.02506336 256.99942981 4.63584541 257.58103784 0.8125 258.4375 C-13.70929162 261.52452689 -28.03279548 261.26604309 -42.77001953 260.35595703 C-46.52096602 260.12476248 -50.23934183 259.94018834 -54 260 C-54.33 259.34 -54.66 258.68 -55 258 C-57.31 258 -59.62 258 -62 258 C-62 257.34 -62 256.68 -62 256 C-63.98 256 -65.96 256 -68 256 C-68 255.34 -68 254.68 -68 254 C-69.423125 254.061875 -69.423125 254.061875 -70.875 254.125 C-74 254 -74 254 -76 252 C-77.91036254 250.94647046 -77.91036254 250.94647046 -79.7890625 250.58984375 C-87.73452522 248.47011783 -94.89519579 243.61751853 -101.5625 238.9375 C-102.15788574 238.52636963 -102.75327148 238.11523926 -103.36669922 237.69165039 C-106.88257045 235.1539812 -108.92648003 232.77605874 -111 229 C-112.32303717 228.6278958 -113.65737935 228.29369827 -115 228 C-116.04866371 226.70459188 -117.04325183 225.3647017 -118 224 C-121.32471511 219.47637247 -124.74924961 215.10088752 -128.375 210.8125 C-139.10184289 197.72791144 -146.41200176 182.91262178 -151.3125 166.8125 C-151.55500488 166.0177124 -151.79750977 165.2229248 -152.04736328 164.40405273 C-155.34927841 153.00836188 -156.39120301 141.90616565 -156.375 130.0625 C-156.37445618 129.38702118 -156.37391235 128.71154236 -156.37335205 128.01559448 C-156.2422103 92.39172513 -142.42189765 62.0040537 -118.03125 36.33984375 C-116.2201715 34.25362063 -115.19678897 32.44924254 -114 30 C-113.360625 29.855625 -112.72125 29.71125 -112.0625 29.5625 C-111.381875 29.376875 -110.70125 29.19125 -110 29 C-109.58105469 28.25234375 -109.16210938 27.5046875 -108.73046875 26.734375 C-104.07779968 19.38252771 -93.7162916 14.65568732 -86.1875 10.5 C-85.5903418 10.16186279 -84.99318359 9.82372559 -84.37792969 9.4753418 C-79.84670581 7.06180974 -76.03357205 6.39869878 -71 6 C-71 5.34 -71 4.68 -71 4 C-69.69933594 3.87625 -68.39867188 3.7525 -67.05859375 3.625 C-62.29087336 3.0953569 -57.72193756 2.11556185 -53.0625 1 C-35.21703018 -3.07668067 -18.02789827 -2.47229436 0 0 Z M-38.3125 59.375 C-38.9943335 59.50100586 -39.67616699 59.62701172 -40.37866211 59.75683594 C-45.93472301 60.85314811 -50.06987716 61.87075094 -54 66 C-55.44936023 66.92353341 -56.93148137 67.7970707 -58.4375 68.625 C-59.19933594 69.05039063 -59.96117187 69.47578125 -60.74609375 69.9140625 C-62.84158566 70.92367559 -64.7292378 71.53446789 -67 72 C-67 72.66 -67 73.32 -67 74 C-67.598125 74.061875 -68.19625 74.12375 -68.8125 74.1875 C-71.88791343 75.32979642 -72.45477272 77.17828061 -74 80 C-75.6875 81.8125 -75.6875 81.8125 -77 83 C-77.66 82.67 -78.32 82.34 -79 82 C-92.52626495 100.09513666 -98.62748205 118.53142577 -95.71142578 141.24804688 C-93.49871868 154.09065827 -88.04323993 168.29117657 -78 177 C-77.31292969 177.33386719 -76.62585938 177.66773438 -75.91796875 178.01171875 C-74 179 -74 179 -72 182.0625 C-70.37272777 185.09863329 -70.37272777 185.09863329 -68.0625 185.625 C-67.0415625 185.810625 -67.0415625 185.810625 -66 186 C-61.30909091 189.38181818 -61.30909091 189.38181818 -60 192 C-56.97065509 192.65772428 -56.97065509 192.65772428 -54 193 C-54 193.66 -54 194.32 -54 195 C-52.88625 195.12375 -51.7725 195.2475 -50.625 195.375 C-47 196 -47 196 -45 198 C-38.67641137 200.44477539 -32.46486801 200.33246096 -25.75 200.3125 C-24.68136719 200.32861328 -23.61273438 200.34472656 -22.51171875 200.36132812 C-13.05416028 200.36707391 -2.76560124 199.10072315 4.875 193.125 C12.98913999 186.92793704 12.98913999 186.92793704 18 186 C18 185.34 18 184.68 18 184 C18.57105469 183.91492188 19.14210938 183.82984375 19.73046875 183.7421875 C29.02610367 180.70230689 35.08236913 168.38334609 39.4375 160.34765625 C48.18965216 142.60891928 48.21589646 122.50673933 42 104 C38.31458198 94.70679894 33.17441206 85.94651619 25 80 C23.7315625 78.700625 23.7315625 78.700625 22.4375 77.375 C20.16061309 74.8115594 20.16061309 74.8115594 17 74 C16.71125 73.34 16.4225 72.68 16.125 72 C15.75375 71.34 15.3825 70.68 15 70 C13.33579249 69.65459844 11.66866163 69.32319845 10 69 C7.61328125 67.87890625 7.61328125 67.87890625 5.3125 66.5625 C4.54550781 66.13066406 3.77851563 65.69882813 2.98828125 65.25390625 C1 64 1 64 -1 62 C-13.55709219 58.01755346 -25.42060264 56.98755729 -38.3125 59.375 Z " fill="#000000" transform="translate(158,4)"/>
+<path d="M0 0 C20.79 0 41.58 0 63 0 C63 16.86141981 63 16.86141981 55.45507812 25.31591797 C52.6557682 28.55579043 50.13807143 32.01930335 47.5625 35.4375 C46.4494701 36.89571827 45.33489896 38.35276149 44.21875 39.80859375 C43.40664062 40.86796143 43.40664062 40.86796143 42.578125 41.94873047 C41.10993455 43.8571055 39.63503273 45.75998311 38.15625 47.66015625 C37.71595459 48.22742432 37.27565918 48.79469238 36.82202148 49.37915039 C35.6559762 50.8797076 34.48634596 52.37747717 33.31640625 53.875 C30.39790129 57.81227482 27.71858584 61.92212123 25 66 C39.19 66.33 53.38 66.66 68 67 C67 81 67 81 66 83 C43.56 83 21.12 83 -2 83 C-2 66.93912639 -2 66.93912639 3.4375 60.875 C4.46188987 59.64726682 5.48161733 58.41562478 6.49609375 57.1796875 C6.95169678 56.66132324 7.4072998 56.14295898 7.87670898 55.60888672 C9.15839938 53.77312499 9.4707607 52.1542953 10 50 C11.32640203 49.31964724 12.6609774 48.65516463 14 48 C16.03128758 45.69799634 16.03128758 45.69799634 18 42.875 C19.15822266 41.28365234 19.15822266 41.28365234 20.33984375 39.66015625 C20.75991699 39.0789502 21.17999023 38.49774414 21.61279297 37.89892578 C23.13846003 35.81046425 24.69281279 33.74569993 26.25390625 31.68359375 C27.07665039 30.59618896 27.07665039 30.59618896 27.91601562 29.48681641 C29.00628616 28.04702557 30.09742047 26.60788838 31.18945312 25.16943359 C33.78825051 22.3495533 33.78825051 22.3495533 35 19 C23.45 18.67 11.9 18.34 0 18 C-2.68328157 12.63343685 -0.37426972 5.98831547 0 0 Z M37 16 C38 18 38 18 38 18 Z " fill="#000000" transform="translate(100,92)"/>
+<path d="M0 0 C22.11 0 44.22 0 67 0 C67 0.33 67 0.66 67 1 C44.89 1 22.78 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(99,176)"/>
+<path d="M0 0 C20.79 0 41.58 0 63 0 C63 0.33 63 0.66 63 1 C42.21 1 21.42 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(100,90)"/>
+<path d="M0 0 C13.86 0.33 27.72 0.66 42 1 C42 1.33 42 1.66 42 2 C27.81 2 13.62 2 -1 2 C-0.67 1.34 -0.34 0.68 0 0 Z " fill="#000000" transform="translate(126,156)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 10.23 1 20.46 1 31 C0.67 31 0.34 31 0 31 C0 20.77 0 10.54 0 0 Z " fill="#000000" transform="translate(0,118)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 8.25 1 16.5 1 25 C0.67 25 0.34 25 0 25 C0 16.75 0 8.5 0 0 Z " fill="#000000" transform="translate(265,121)"/>
+<path d="M0 0 C7.92 0 15.84 0 24 0 C24 0.33 24 0.66 24 1 C16.08 1 8.16 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(121,202)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 6.6 1 13.2 1 20 C0.67 20 0.34 20 0 20 C0 13.4 0 6.8 0 0 Z " fill="#000000" transform="translate(63,123)"/>
+<path d="M0 0 C5.94 0 11.88 0 18 0 C18 0.33 18 0.66 18 1 C12.06 1 6.12 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(124,0)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 5.61 1 11.22 1 17 C0.67 17 0.34 17 0 17 C0 11.39 0 5.78 0 0 Z " fill="#000000" transform="translate(202,125)"/>
+<path d="M0 0 C0 0.33 0 0.66 0 1 C-7.92 1.495 -7.92 1.495 -16 2 C-16 1.67 -16 1.34 -16 1 C-10.61509359 0.08342019 -5.45769811 -0.11138159 0 0 Z " fill="#000000" transform="translate(137,63)"/>
+<path d="M0 0 C0 0.33 0 0.66 0 1 C-4.95 1.33 -9.9 1.66 -15 2 C-15 1.67 -15 1.34 -15 1 C-10.03926578 -0.32286246 -5.08888488 -0.08893197 0 0 Z " fill="#000000" transform="translate(123,1)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 4.95 1 9.9 1 15 C0.67 15 0.34 15 0 15 C0 10.05 0 5.1 0 0 Z " fill="#000000" transform="translate(164,92)"/>
+<path d="M0 0 C4.62 0 9.24 0 14 0 C14 0.33 14 0.66 14 1 C9.38 1 4.76 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(126,266)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 4.29 1 8.58 1 13 C0.67 13 0.34 13 0 13 C0 8.71 0 4.42 0 0 Z " fill="#000000" transform="translate(96,161)"/>
+<path d="M0 0 C-3.63423209 2.32590854 -6.77088331 2.16265833 -11 2 C-11 1.67 -11 1.34 -11 1 C-7.27569643 0.30710631 -3.78916254 -0.11144596 0 0 Z " fill="#000000" transform="translate(162,263)"/>
+<path d="M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(140,265)"/>
+<path d="M0 0 C3.3 0 6.6 0 10 0 C10 0.33 10 0.66 10 1 C6.7 1 3.4 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(115,265)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 3.3 1 6.6 1 10 C0.67 10 0.34 10 0 10 C0 6.7 0 3.4 0 0 Z " fill="#000000" transform="translate(98,92)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 2.97 1 5.94 1 9 C0.67 9 0.34 9 0 9 C0 6.03 0 3.06 0 0 Z " fill="#000000" transform="translate(168,164)"/>
+<path d="M0 0 C2.97 0 5.94 0 9 0 C9 0.33 9 0.66 9 1 C6.03 1 3.06 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(143,1)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 2.64 1 5.28 1 8 C0.67 8 0.34 8 0 8 C0 5.36 0 2.72 0 0 Z " fill="#000000" transform="translate(264,146)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 2.64 1 5.28 1 8 C0.67 8 0.34 8 0 8 C0 5.36 0 2.72 0 0 Z " fill="#000000" transform="translate(264,112)"/>
+<path d="M0 0 C2.64 0 5.28 0 8 0 C8 0.33 8 0.66 8 1 C5.36 1 2.72 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(137,64)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 2.31 1 4.62 1 7 C0.67 7 0.34 7 0 7 C0 4.69 0 2.38 0 0 Z " fill="#000000" transform="translate(1,149)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 2.31 1 4.62 1 7 C0.67 7 0.34 7 0 7 C0 4.69 0 2.38 0 0 Z " fill="#000000" transform="translate(1,111)"/>
+<path d="M0 0 C1.98 0 3.96 0 6 0 C6 0.33 6 0.66 6 1 C4.02 1 2.04 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(109,264)"/>
+<path d="M0 0 C1.485 0.99 1.485 0.99 3 2 C2.67 2.66 2.34 3.32 2 4 C1.34 2.68 0.68 1.36 0 0 Z " fill="#000000" transform="translate(33,220)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.98 1 3.96 1 6 C0.67 6 0.34 6 0 6 C0 4.02 0 2.04 0 0 Z " fill="#000000" transform="translate(263,154)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.98 1 3.96 1 6 C0.67 6 0.34 6 0 6 C0 4.02 0 2.04 0 0 Z " fill="#000000" transform="translate(201,142)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.98 1 3.96 1 6 C0.67 6 0.34 6 0 6 C0 4.02 0 2.04 0 0 Z " fill="#000000" transform="translate(201,119)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.98 1 3.96 1 6 C0.67 6 0.34 6 0 6 C0 4.02 0 2.04 0 0 Z " fill="#000000" transform="translate(97,102)"/>
+<path d="M0 0 C1.98 0 3.96 0 6 0 C6 0.33 6 0.66 6 1 C4.02 1 2.04 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(152,2)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(169,159)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(2,156)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(64,143)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(64,118)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(263,107)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(2,105)"/>
+<path d="M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z " fill="#000000" transform="translate(262,102)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(162,262)"/>
+<path d="M0 0 C0.99 0.495 0.99 0.495 2 1 C1.67 1.66 1.34 2.32 1 3 C0.67 2.01 0.34 1.02 0 0 Z " fill="#000000" transform="translate(28,214)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(145,201)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(116,201)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(260,168)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(4,165)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(261,164)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(3,161)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(262,160)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(199,152)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(65,149)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(200,148)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(131,149)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(141,136)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(123,125)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(151,123)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(154,119)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(200,115)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(65,114)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(199,111)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(3,101)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(4,97)"/>
+<path d="M0 0 C1 4 1 4 1 4 Z " fill="#000000" transform="translate(260,95)"/>
+<path d="M0 0 C0.99 0.33 1.98 0.66 3 1 C2.01 1 1.02 1 0 1 C0 0.67 0 0.34 0 0 Z " fill="#000000" transform="translate(171,75)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(150,66)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(112,66)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(146,65)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(116,65)"/>
+<path d="M0 0 C0 3 0 3 0 3 Z " fill="#000000" transform="translate(34,44)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(162,4)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(99,4)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(158,3)"/>
+<path d="M0 0 C4 1 4 1 4 1 Z " fill="#000000" transform="translate(104,3)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(100,262)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(166,261)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(93,260)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(87,258)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(150,200)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(113,200)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(154,67)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(109,67)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(176,8)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(90,7)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(170,6)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(93,6)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#000000" transform="translate(96,5)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(173,259)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(176,258)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(181,256)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(80,255)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(186,254)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(188,253)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(190,252)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(157,198)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(107,198)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(98,194)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(201,20)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(196,17)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(194,16)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(188,13)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(186,12)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(184,11)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(82,10)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(179,9)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#000000" transform="translate(85,9)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+<path d="" fill="#000000" transform="translate(0,0)"/>
+</svg>
