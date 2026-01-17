@@ -10,7 +10,10 @@ const genos = Genos({
 
 export const metadata: Metadata = {
   title: "Gen Z Eight Ball",
-  description: "Ask the Magic Eight Ball for Gen Z wisdom."
+  description: "Ask the Magic Eight Ball for Gen Z wisdom.",
+  icons: {
+    icon: "/favicon.png"
+  }
 }
 
 const THEME_KEY = "gzeightball-theme"
